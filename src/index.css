@@ -122,3 +122,15 @@
 
 /* Phase 2: About and Journey */
 .story-page h1{font-size:clamp(2rem,4vw,3.2rem);max-width:24ch}.about-intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,280px);gap:40px;align-items:center}.about-portrait{width:100%;max-width:280px;border-radius:16px;border:1px solid var(--teal);aspect-ratio:4/5;object-fit:cover}.story-block{margin-top:48px;padding-top:32px;border-top:1px solid var(--line)}.about-cards{grid-template-columns:repeat(2,minmax(0,1fr))}.chapter-list{list-style:none;padding:0;margin:36px 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.chapter-card{display:block;height:100%;border-left:3px solid var(--teal)}.chapter-card:hover{border-color:var(--teal)}.chapter-card h2{font-size:1.45rem;margin:10px 0}.chapter-label{margin-top:32px}.chapter-detail{max-width:880px}.reflection{margin-top:32px;border-left:3px solid var(--gold)}.reflection h2{font-size:1.3rem}@media(max-width:768px){.about-intro,.about-cards,.chapter-list{grid-template-columns:1fr}.about-portrait{justify-self:center}.story-block{margin-top:32px}}
+
+/* Phase 3: Expertise (scoped to preserve approved pages) */
+.expertise-page .expertise-card{display:flex;flex-direction:column;min-width:0}
+.expertise-page .expertise-grid .expertise-card:last-child:nth-child(odd){grid-column:1/-1}
+.expertise-page .expertise-tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:18px 0 0}
+.expertise-page .expertise-tags li{border:1px solid var(--line);border-radius:6px;padding:5px 9px;color:var(--muted);font-size:.82rem;overflow-wrap:anywhere}
+.expertise-page .expertise-heading{display:flex;align-items:center;gap:12px}
+.expertise-page .expertise-heading svg{flex-shrink:0;color:var(--teal)}
+.expertise-page .expertise-credentials{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;list-style:none;padding:0;margin:28px 0}
+.expertise-page .expertise-credentials li{display:flex;align-items:flex-start;gap:12px}
+.expertise-page .expertise-credentials svg{flex-shrink:0;margin-top:3px}
+@media(max-width:768px){.expertise-page .expertise-credentials,.expertise-page .three{grid-template-columns:1fr}}
