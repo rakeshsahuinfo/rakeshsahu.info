@@ -134,3 +134,15 @@
 .expertise-page .expertise-credentials li{display:flex;align-items:flex-start;gap:12px}
 .expertise-page .expertise-credentials svg{flex-shrink:0;margin-top:3px}
 @media(max-width:768px){.expertise-page .expertise-credentials,.expertise-page .three{grid-template-columns:1fr}}
+
+/* Phase 4: Insights and Contact — scoped styles */
+.insights-page .insight-topics article:last-child:nth-child(odd){grid-column:1/-1}
+.insights-page .text-link svg{display:inline-block;vertical-align:middle}
+.contact-page .contact-interests{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:24px 0}
+.contact-page .contact-interests li{border:1px solid var(--line);border-radius:6px;padding:8px 12px;color:var(--muted)}
+.contact-page .contact-channels{max-width:780px}
+.contact-page .contact-channel{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:16px}
+.contact-page .contact-channel h3{margin:0 0 4px}
+.contact-page .contact-channel p{overflow-wrap:anywhere}
+.contact-page .contact-channel:hover{border-color:var(--teal)}
+@media(max-width:480px){.contact-page .contact-channel{padding:16px;gap:12px}}
